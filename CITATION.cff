@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ThermoFace AI - Sistema de Detección de Temperatura Corporal con Reconocimiento Facial"
+authors:
+  - family-names: "Flores Zambrano"
+    given-names: "Erick Reinaldo"
+    affiliation: "Universidad de Guayaquil / Universidad Técnica de Manabí"
+date-released: 2026-02-12
+url: "https://github.com/erick007bon/thermoface-ai"
+license: MIT
+keywords:
+  - face-recognition
+  - temperature-detection
+  - deep-learning
+  - computer-vision
+  - tensorflow
+  - python
+  - healthcare
+  - artificial-intelligence
